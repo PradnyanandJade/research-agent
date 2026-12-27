@@ -1,5 +1,6 @@
 # Research Agent
-![Uploading image.png…]()
+<img width="1373" height="921" alt="image" src="https://github.com/user-attachments/assets/bf62e8cf-2647-45fc-8882-8c24f0ed0aac" />
+
 
 ## Problem
 
